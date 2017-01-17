@@ -3,7 +3,7 @@
  * 고생끝UWP시작_권영철_0114.pdf - UWP 및 UWP 관련 기능 설명 
  * MVVM  
   * [MVVM Pattern을 사용하는 개발자를 위한 안내](http://kaki104.tistory.com/531)
-  * [Template10을 이용해서 UWP 앱 개발하기 Part1](http://kaki104.tistory.com/532)
+  * [Template10을 이용해서 UWP 앱 개발하기 Part1](http://kaki104.tistory.com/531)
   * [Template10을 이용해서 UWP 앱 개발하기 Part2](http://kaki104.tistory.com/532)
 
 ## 2-Assets - 실습자료 - 미리 준비된 파일
