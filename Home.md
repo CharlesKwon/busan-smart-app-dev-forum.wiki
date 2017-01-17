@@ -8,5 +8,5 @@
 
 ## 3-Sample - 완성예제 - 단계별로 완성된 예제 파일
  * #1 - Layout, VisualStates, AdaptiveTrigger, RelativePanel > 권영철 
- * #2 - Model, Property, Command, Navigation > 박문찬
- * #3 - Service, Json > 권영철, 박문찬
+ * #2 - Model, Property, Command, Navigation > 권영철, 박문찬
+ * #3 - Service, Json > 박문찬
